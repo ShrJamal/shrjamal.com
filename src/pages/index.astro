@@ -1,12 +1,10 @@
 ---
 import About from "~/components/About.astro"
 import Contact from "~/components/Contact.astro"
-import Dock from "~/components/Dock.astro"
 import Hero from "~/components/Hero.astro"
 import Process from "~/components/Process.astro"
 import Products from "~/components/Products.astro"
 import Services from "~/components/Services.astro"
-import Navbar from "~/components/TheNavbar.astro"
 import RootLayout from "~/layouts/RootLayout.astro"
 
 // schema.org Organization data so search engines can show the business,
@@ -40,21 +38,12 @@ const organization = {
     type="application/ld+json"
     set:html={JSON.stringify(organization)}
   />
-  <Navbar />
-  <!-- The desktop: each section is a window, some sharing a row. -->
-  <main
-    class="mx-auto flex max-w-[1400px] flex-col gap-[clamp(28px,4vw,52px)] px-[clamp(16px,4vw,64px)] pt-[clamp(24px,4vw,56px)] pb-8"
-  >
+  <main tabindex="-1" id="main">
     <Hero />
-    <div class="flex flex-wrap items-start gap-[clamp(24px,3vw,40px)]">
-      <Services />
-      <Process />
-    </div>
     <Products />
-    <div class="flex flex-wrap items-start gap-[clamp(24px,3vw,40px)]">
-      <About />
-      <Contact />
-    </div>
-    <Dock />
+    <Services />
+    <Process />
+    <About />
+    <Contact />
   </main>
 </RootLayout>

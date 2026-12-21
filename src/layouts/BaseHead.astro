@@ -41,17 +41,16 @@ const ogImg = Astro.props.ogImg || "/og-image.jpg"
 <!-- Icons -->
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-<!-- Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link
-  href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
-  rel="stylesheet"
-/>
+<link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin />
 
 <!-- Apply the saved theme before paint to avoid a flash of the wrong colors. -->
 <script is:inline>
-  const saved = localStorage.getItem("sajam-theme")
+  let saved
+  try {
+    saved = localStorage.getItem("sajam-theme")
+  } catch {
+    // Use the system theme if browser storage is blocked.
+  }
   const theme =
     saved === "light" || saved === "dark"
       ? saved

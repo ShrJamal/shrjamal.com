@@ -1,4 +1,5 @@
 ---
+import Navbar from "~/components/TheNavbar.astro"
 import TheFooter from "~/components/TheFooter.astro"
 import BaseHead from "./BaseHead.astro"
 
@@ -11,12 +12,14 @@ export interface Props {
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" id="top">
   <head>
     <BaseHead {...Astro.props} />
     <slot name="head" />
   </head>
   <body class:list={["min-h-svh", Astro.props.class]}>
+    <a class="skip" href="#main">Skip to content</a>
+    <Navbar />
     <slot />
     <TheFooter />
   </body>

@@ -1,79 +1,14 @@
----
-import Window from "~/components/Window.astro"
-import { products } from "~/lib/projects"
----
-
-<div class="flex flex-wrap items-start gap-[clamp(24px,3vw,40px)]">
-  <Window
-    id="welcome"
-    title="welcome.txt"
-    class="flex-[1.5_1_520px]"
-  >
-    <div class="flex flex-col gap-[22px] p-[clamp(24px,4vw,52px)]">
-      <!-- One heading for search engines, set as a large line and a smaller one. -->
-      <h1 class="flex flex-col gap-[22px] font-bold">
-        <span class="text-[clamp(42px,6.4vw,92px)] leading-[0.95] tracking-[-0.045em]">
-          We build useful software<span class="text-accent">.</span>
-        </span>
-        <span class="text-[clamp(20px,2.2vw,28px)] leading-[1.2] font-semibold tracking-[-0.015em]">
-          {/* Explicit space: Astro drops the line break before an inline element. */}
-          Web products, mobile apps, and{" "}<span
-            class="rounded bg-note px-1.5 whitespace-nowrap text-navy">internal tools</span
-          >.
-        </span>
-      </h1>
-      <p class="max-w-[54ch] text-[17px] leading-[1.6] text-muted">
-        Because we run our own products too, we care about the unglamorous parts: reliability,
-        support, billing, and what happens after launch.
-      </p>
-      <div class="mt-1.5 flex flex-wrap gap-4">
-        <a
-          href="#contact"
-          class="btn btn-primary"
-        >
-          Tell us what you need
-        </a>
-        <a
-          href="#work"
-          class="btn"
-        >
-          See what we have built ↓
-        </a>
-      </div>
-    </div>
-  </Window>
-
-  <div
-    class="flex min-w-0 flex-[1_1_340px] flex-col gap-[clamp(20px,2.5vw,32px)] pt-[clamp(0px,3vw,44px)]"
-  >
-    <Window
-      tone="terminal"
-      title="terminal"
-      aria-label="Terminal"
-      class="rotate-[0.8deg]"
-    >
-      <div class="px-[22px] pt-5 pb-6 font-mono text-sm leading-[1.9] wrap-anywhere">
-        <div><span class="text-[#38bdf8]">$</span> sajam build --for real businesses</div>
-        <div><span class="text-[#38bdf8]">[ok]</span> web products</div>
-        <div><span class="text-[#38bdf8]">[ok]</span> mobile apps</div>
-        <div><span class="text-[#38bdf8]">[ok]</span> internal tools</div>
-        <div class="mt-2.5"><span class="text-[#38bdf8]">$</span> sajam status</div>
-        <div class="text-[#b3c0d9]">{products.length} projects shipped</div>
-        <div class="text-[#b3c0d9]">stacks: web · mobile · cloud</div>
-        <div class="mt-2.5">
-          <span class="text-[#38bdf8]">$</span>
-          <span
-            class="term-cursor"
-            aria-hidden="true"></span>
-        </div>
-      </div>
-    </Window>
-
-    <!-- Sticky note pinned to the desktop. -->
-    <p
-      class="max-w-[250px] -rotate-[2.5deg] self-end border-2 border-edge bg-note px-5 py-[18px] text-[19px] leading-tight font-semibold tracking-[-0.01em] text-navy shadow-[5px_5px_0_var(--color-edge)]"
-    >
-      We reply within one business day.
+<section class="hero" id="welcome">
+  <div>
+    <p class="eyebrow">Independent software studio</p>
+    <h1>Software for the<br /><span>way you work.</span></h1>
+    <p class="intro">
+      We design and build web apps, mobile apps, and internal tools for founders and small teams.
     </p>
+    <div class="flex flex-wrap gap-3">
+      <a class="btn primary" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
+      <a class="btn" href="#work">View work <span aria-hidden="true">↓</span></a>
+    </div>
   </div>
-</div>
+  <img class="stack" src="/stack.svg" alt="" width="560" height="460" />
+</section>

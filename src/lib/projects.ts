@@ -23,6 +23,7 @@ export const products = [
     src: "https://chargebell.com",
     host: "chargebell.com",
     img: ChargeBellImg,
+    summary: "Stripe payment alerts and daily reports in Slack.",
     description:
       "ChargeBell posts Stripe activity in Slack, including payments, payouts, failed cards, refunds, disputes, and subscription changes. Teams can choose which alerts go where, set minimum amounts, and keep noisy events out of the channel.",
     problem:
@@ -44,6 +45,7 @@ export const products = [
     src: "https://orbdoc.com",
     host: "orbdoc.com",
     img: OrbDocImg,
+    summary: "Clinical notes drafted from patient visits.",
     description:
       "OrbDoc's OrbVoice app listens during a patient visit and turns the conversation into a draft clinical note while the doctor is still in the room. The physician reviews it, makes any edits, and sends it to the EHR instead of typing everything afterward.",
     problem:
@@ -65,6 +67,7 @@ export const products = [
     src: "https://korgiboard.com",
     host: "korgiboard.com",
     img: KorgiImg,
+    summary: "Project boards built from a single prompt.",
     description:
       "Korgi turns a short prompt into a working Kanban board, then lets the team pull in files and meetings from Google Workspace, Microsoft 365, and Zoom. It keeps the plan, the source material, and the finished work in one place.",
     problem:
@@ -87,6 +90,7 @@ export const products = [
     src: "https://pdftoolz.com",
     host: "pdftoolz.com",
     img: PDFToolzImg,
+    summary: "Edit and sign PDFs without uploading them.",
     description:
       "PDFToolz puts the common PDF jobs in one place: merge, split, compress, convert, edit, sign, and protect. Files stay on the device while you work, which keeps the tools quick and private.",
     problem:
@@ -108,6 +112,7 @@ export const products = [
     src: "https://jsonkit.com",
     host: "jsonkit.com",
     img: JsonKitImg,
+    summary: "Format and check JSON in the browser.",
     description:
       "JsonKit is a collection of 71 developer tools for working with JSON, code, URLs, SQL, and QR codes. Everything runs in the browser, so you can paste real data without sending it to a server.",
     problem:
@@ -129,6 +134,7 @@ export const products = [
     src: "https://convertur.com",
     host: "convertur.com",
     img: ConverturImg,
+    summary: "Convert files without sending them to a server.",
     description:
       "Convertur handles images, PDFs, audio, video, documents, and data files without uploading them first. Drop in a file, pick an output, and the conversion runs in the browser.",
     problem:
@@ -150,6 +156,7 @@ export const products = [
     src: "https://thumbnail-grabber.com",
     host: "thumbnail-grabber.com",
     img: ThumbnailGrabberImg,
+    summary: "Find and compare cover images from video links.",
     description:
       "Paste a video link and Thumbnail Grabber finds every available image size. It works with YouTube, TikTok, Vimeo, Dailymotion, and Rumble, with tools for previews, comparisons, quick edits, and bulk downloads.",
     problem:
@@ -171,6 +178,7 @@ export const products = [
     src: "https://2048.club",
     host: "2048.club",
     img: _2048club,
+    summary: "Multiplayer puzzles with custom boards.",
     description:
       "A fresh take on 2048 with board sizes from 3x3 to 8x8, custom tile themes, multiplayer rooms, leaderboards, and several puzzle variants. The familiar game is still at the center. There is simply more to do with it.",
     problem:
@@ -192,6 +200,7 @@ export const products = [
     src: "https://linkdap.com/feed",
     host: "linkdap.com",
     img: LinkDapImg,
+    summary: "A community feed for sharing ideas and opportunities.",
     description:
       "LinkDap is a community feed for people sharing ideas, questions, and opportunities. Posts, curated listings, topic spaces, bookmarks, replies, and discovery keep useful conversations from getting lost.",
     problem:
@@ -213,6 +222,7 @@ export const products = [
     src: "https://elfilaha.com",
     host: "elfilaha.com",
     img: ElfilahaImg,
+    summary: "Practical farming guides in Arabic for Morocco.",
     description:
       "Elfilaha publishes practical farming information in Arabic for people in Morocco. Its articles cover subsidies, crops, irrigation, farm projects, land rules, and the everyday questions farmers and students actually have.",
     problem:
@@ -233,6 +243,8 @@ export const products = [
     src: "https://codecanyon.net/item/flutterfire-social-messenger/25605604",
     host: "codecanyon.net",
     img: FlutterFireImg,
+    imgAlt: "FlutterFire Social promotional artwork showing the mobile feed and stories",
+    summary: "A starter app for social feeds and group chat.",
     description:
       "A complete Flutter and Firebase starter for building a social app. It includes phone sign-in, posts, likes, comments, follows, search, private and group chat, moderation, push notifications, analytics, ads, and dark mode.",
     problem:
@@ -255,6 +267,8 @@ export const products = [
     // No src: the site is no longer online, so the case study shows no link.
     host: "dems.dev",
     img: DEMSImg,
+    imgAlt: "DEMS logo with the words Democratic Elections Made Simple",
+    summary: "Election information in plain language.",
     description:
       "A civic tech platform we developed for a client, built to make election information easier to understand and democratic participation easier to navigate.",
     problem:
@@ -276,6 +290,8 @@ export type Product = {
   src?: string
   host: string
   img: ImageMetadata
+  imgAlt?: string
+  summary: string
   description: string
   problem: string
   built: string[]

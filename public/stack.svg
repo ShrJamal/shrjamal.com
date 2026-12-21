@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" fill="none">
+  <defs>
+    <pattern id="grid" width="56" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 0 56 32M0 32 56 0" stroke="#6993ec" stroke-opacity=".24" stroke-width=".8"/>
+    </pattern>
+    <radialGradient id="fade">
+      <stop offset=".44" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="edge"><ellipse cx="280" cy="230" rx="284" ry="230" fill="url(#fade)"/></mask>
+    <linearGradient id="glass" x2=".3" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#deebff"/>
+    </linearGradient>
+    <linearGradient id="side">
+      <stop stop-color="#d5e6ff"/><stop offset=".47" stop-color="#edf5ff"/>
+      <stop offset=".53" stop-color="#a4c4ff"/><stop offset="1" stop-color="#e9f4ff"/>
+    </linearGradient>
+    <linearGradient id="blue" x2=".85" y2="1">
+      <stop stop-color="#8cc6ff"/><stop offset=".37" stop-color="#528cff"/>
+      <stop offset="1" stop-color="#1743ff"/>
+    </linearGradient>
+    <linearGradient id="depth">
+      <stop stop-color="#245cff"/><stop offset=".46" stop-color="#598fff"/>
+      <stop offset=".55" stop-color="#0731e7"/><stop offset="1" stop-color="#417bff"/>
+    </linearGradient>
+    <filter id="soft" x="-.5" y="-.5" width="2" height="2"><feGaussianBlur stdDeviation="15"/></filter>
+    <path id="face" d="M-148-12-22-84Q0-96 22-84L148-12Q169 0 148 12L22 84Q0 96-22 84L-148 12Q-169 0-148-12Z"/>
+    <path id="lip" d="M-158.5 0v16q0 6 10.5 12L-22 100Q0 112 22 100L148 28Q158.5 22 158.5 16V0"/>
+    <g id="slab" stroke="#81aaff" stroke-width="1.1">
+      <use href="#lip" fill="url(#side)"/>
+      <use href="#face" fill="url(#glass)"/>
+      <use href="#face" transform="scale(.95)" stroke="#fff" stroke-width="2"/>
+    </g>
+    <g id="point">
+      <circle r="5" fill="#fff" stroke="#749cff"/>
+      <circle r="2.5" fill="#275dff"/>
+    </g>
+    <path id="cross" d="M-5 0H5M0-5V5" stroke="#5286fc" stroke-width="1.5"/>
+  </defs>
+  <path fill="url(#grid)" mask="url(#edge)" d="M0 0h560v460H0z"/>
+  <g stroke="#6b98fa" stroke-width="1.2">
+    <path d="m57 199 60-34h110m-34 82-81 46v27l-49 28m304-100 83-47v-37l49-28m-151 151 110 63h53"/>
+    <path stroke-dasharray="4 5" d="M122 135v173M438 135v173M280 21v410M28 245l158 90M532 245l-158 90"/>
+  </g>
+  <use href="#cross" x="112" y="96"/><use href="#cross" x="420" y="80"/>
+  <use href="#cross" x="168" y="384"/><use href="#cross" x="476" y="272"/>
+  <use href="#point" x="57" y="199"/><use href="#point" x="63" y="348"/>
+  <use href="#point" x="499" y="136"/><use href="#point" x="511" y="350"/>
+  <g transform="translate(280 302)">
+    <use href="#face" y="24" fill="#4175fa" opacity=".24" filter="url(#soft)"/>
+    <use href="#slab"/>
+    <use href="#face" transform="scale(.84)" stroke="#80a9ff" stroke-dasharray="3 4"/>
+    <use href="#face" y="-18" fill="#4a85fc" opacity=".44" filter="url(#soft)"/>
+    <g transform="translate(77 60) skewY(-30)" fill="#3777ff">
+      <rect width="42" height="4" rx="2"/><circle cx="51" cy="2" r="2.2"/><circle cx="59" cy="2" r="2.2"/>
+    </g>
+  </g>
+  <g transform="translate(280 219)">
+    <use href="#slab"/>
+    <use href="#face" transform="scale(.82)" stroke="#538bff"/>
+    <use href="#face" y="-20" fill="#245aff" opacity=".47" filter="url(#soft)"/>
+    <path d="M-130 30v7m6-4v7m6-3v7m6-4v7m6-3v7m6-4v7m6-3v7m6-4v7m6-3v7m6-4v7m6-3v7m6-4v7" stroke="#508bff" stroke-width="2"/>
+  </g>
+  <path d="M122 148v72m316-72v72M280 228v82" stroke="#4978f7" stroke-dasharray="4 4"/>
+  <g transform="translate(280 134)">
+    <use href="#lip" fill="url(#depth)" stroke="#1744f9"/>
+    <use href="#face" fill="url(#blue)" stroke="#2f69ff"/>
+    <use href="#face" transform="scale(.98)" stroke="#fff" stroke-opacity=".55"/>
+    <use href="#face" transform="scale(.81)" stroke="#fff" stroke-opacity=".3" stroke-dasharray="4 4"/>
+    <g transform="matrix(1.94 -1.11 1.94 1.11 -77.6 0)">
+      <path d="M2 16 10 3h29l-7 11H16l-2 3h18l6 7-8 13H1l7-11h16l2-3H8z" fill="white"/>
+    </g>
+    <path d="M86 51v5m8-10v5m8-9v5" stroke="white" stroke-linecap="round" stroke-width="3"/>
+  </g>
+</svg>
