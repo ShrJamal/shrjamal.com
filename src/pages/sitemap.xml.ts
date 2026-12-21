@@ -12,7 +12,6 @@ export const GET: APIRoute = async () => {
   return new Response(genSitemap(entries), {
     headers: {
       "content-type": "application/xml",
-      "Cache-Control": "public, max-age=86400, must-revalidate", // 1 day
     },
   })
 }

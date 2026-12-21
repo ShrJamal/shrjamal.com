@@ -4,10 +4,10 @@
     "allowJs": true,
     "checkJs": true,
     "strictNullChecks": true,
-    "types": ["vite-plus/client", "./worker-configuration.d.ts"],
+    "types": ["vite-plus/client"],
     "paths": {
       "~/*": ["./src/*"]
     }
   },
-  "include": ["src", ".astro/types.d.ts", "*.config.{js,ts}"]
+  "include": ["src", ".astro/types.d.ts", "*.config.ts"]
 }
